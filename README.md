@@ -19,7 +19,8 @@ R01 status: proof and comparator demonstration; parent supplementary spreadsheet
 
 ## Online application
 
-- [Live R01 prototype](https://pv-rank-robustness-audit.earnedcarat3.chatgpt.site)
+- [GitHub Pages application](https://shaikhamalkawi-ux.github.io/pv-exact-decision-margin-audit/) — verified live 25 December 2026.
+- [Mirror R01 prototype](https://pv-rank-robustness-audit.earnedcarat3.chatgpt.site)
 - [Public source repository](https://github.com/shaikhamalkawi-ux/pv-exact-decision-margin-audit)
 
 This is a pilot research artifact; no conference manuscript or acceptance is represented.
