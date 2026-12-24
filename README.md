@@ -1,26 +1,11 @@
-# PV Decision-Margin Audit — R03
-
-Public interactive app: https://shaikhamalkawi-ux.github.io/pv-exact-decision-margin-audit/
-
-Exact rational decision-margin bounds for published photovoltaic evidence. R03 adds the independently published [Madinah field study](https://doi.org/10.3390/su152014831), Tables 1–2, using 16 reported dust/temperature loss values in four ordinal irradiation bands. It introduces shared environment-band weights, uncertain dust importance, exact importance intervals, and two relaxation comparisons. Field data are published summaries, not raw monitoring records. The model is a conditional sensitivity audit, not a procurement or physical-performance guarantee.
-
-## Reproduce R03
-Clone the repository, then from `r03/code`:
-
-```bash
-python -m pip install -r requirements.txt
-python test_exact.py
-python run.py
-python verify_results.py
-python run_structured.py
-python audit_relax.py
-python precision_sensitivity.py
-node test_browser.js
-node test_structured_browser.js
-python figures.py
-python figures_structured.py
-```
-
-The scripts generate the full exact CSVs in `r03/results`. Published summaries and source mapping are included. The HTML app uses exact BigInt and exposes the original evidence cases plus shared-regime Madinah. Group-specific relaxation and heterogeneous printed-digit stress tests are in Python. Source-specific limitations: dust and heat were separate field experiments; ordinal bands are not contemporaneous measurements; no observed weights or calibrated uncertainty. Prior R02 and R01 code retained in their respective folders and Git history. [R02 app snapshot](r02/index.html).
-
-Original code CC0; source facts credited to their respective publications. No unpublished manuscripts or restricted raw data are distributed.
+# PV Decision-Margin Audit — R04 / C06
+[Open the application](https://shaikhamalkawi-ux.github.io/pv-exact-decision-margin-audit/) | [Total-variation certificate](https://shaikhamalkawi-ux.github.io/pv-exact-decision-margin-audit/tv.html)
+R04 adds exact probability-simplex total-variation decision margins and first-loss radii, with an explicit distinction between grouped regimes and record-level support. A private research experiment uses independent Australian PV measurements; no raw or derived DKASC field results are bundled in this public release. Download from the operator under its terms and run the pipeline locally.
+## Reproduction
+- `r04/code/tv_certificate.py`: exact rational lower/upper and first-loss algorithms.
+- `r04/code/field_tv.py`: independent field ingestion, strict hash gates, aggregation, sensitivity and transport decomposition. See [source instructions](r04/code/FIELD_SOURCE.md).
+- `r04/code/test_tv.py`: independent LP and exact witness checks; requires scipy and numpy.
+- `r04/code/test_tv_browser.py`: Python/Node parity tests (Node.js required).
+- `tv.html`: local CSV import, exact BigInt audit and witnesses. Default published Madinah example, not DKASC data. The local import does not transmit the input.
+- Previous independent and shared-regime work: [R03 source and instructions](r03/code/SOURCE.md), [R03 app](r03/index.html). Older versions remain in Git history.
+All original implementation CC0; source material subject to its owners' terms. No unpublished manuscripts or restricted data distributed. No calibrated physical error, future-probability or procurement claim.
