@@ -1,0 +1,38 @@
+{
+  "parent": {
+    "settings": 126,
+    "guaranteed_settings": 50,
+    "pairwise_not_excluded": 236,
+    "joint_possible": 236,
+    "joint_excluded": 142,
+    "joint_hold": 0,
+    "pairwise_false_candidates": 0
+  },
+  "qatar": {
+    "settings": 45,
+    "guaranteed_settings": 4,
+    "pairwise_not_excluded": 228,
+    "joint_possible": 228,
+    "joint_excluded": 132,
+    "joint_hold": 0,
+    "pairwise_false_candidates": 0
+  },
+  "jrc": {
+    "settings": 45,
+    "guaranteed_settings": 9,
+    "pairwise_not_excluded": 108,
+    "joint_possible": 108,
+    "joint_excluded": 432,
+    "joint_hold": 0,
+    "pairwise_false_candidates": 0
+  },
+  "counterexample": {
+    "settings": 1,
+    "guaranteed_settings": 0,
+    "pairwise_not_excluded": 3,
+    "joint_possible": 2,
+    "joint_excluded": 1,
+    "joint_hold": 0,
+    "pairwise_false_candidates": 1
+  }
+}

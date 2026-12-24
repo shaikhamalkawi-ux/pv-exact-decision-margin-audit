@@ -1,0 +1,9 @@
+test_all_cases (__main__.CertificateTests.test_all_cases) ... ok
+test_counterexample (__main__.CertificateTests.test_counterexample) ... ok
+test_random_corner_equivalence (__main__.CertificateTests.test_random_corner_equivalence) ... ok
+test_tie (__main__.CertificateTests.test_tie) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 20.811s
+
+OK
