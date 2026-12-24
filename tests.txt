@@ -1,0 +1,10 @@
+test_fail_closed (test_audit.TestAudit.test_fail_closed) ... ok
+test_nested (test_audit.TestAudit.test_nested) ... ok
+test_symmetry (test_audit.TestAudit.test_symmetry) ... ok
+test_witness_and_interiors (test_audit.TestAudit.test_witness_and_interiors) ... ok
+test_zero (test_audit.TestAudit.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.779s
+
+OK

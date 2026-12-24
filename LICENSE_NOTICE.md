@@ -1,0 +1,1 @@
+Original code and documentation: CC0 1.0 Universal; see LICENSE. Published source matrix and attributed inputs from Energies 19(16), 3908 (2026), remain subject to CC BY 4.0; see SOURCE.md. The CC0 dedication does not change third-party licensing.
