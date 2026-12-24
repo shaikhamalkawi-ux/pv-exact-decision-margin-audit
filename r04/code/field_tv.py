@@ -65,6 +65,7 @@ def outrow(bounds,e):
     return [str(lo-e),str(hi+e),float(lo-e),float(hi+e),'MONO' if lo>e else 'POLY' if hi<-e else 'ABSTAIN']
 
 def main():
+    OUT.mkdir(exist_ok=True)
     summaries={};all_data={};field=[];bins=[];monthly=[];thresholds=[]
     for y in [2022,2023]:
         groups,months,rows,stats=parse(y);all_data[y]=(groups,months,rows)

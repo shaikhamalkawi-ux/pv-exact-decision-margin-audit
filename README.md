@@ -6,6 +6,7 @@ R04 adds exact probability-simplex total-variation decision margins and first-lo
 - `r04/code/field_tv.py`: independent field ingestion, strict hash gates, aggregation, sensitivity and transport decomposition. See [source instructions](r04/code/FIELD_SOURCE.md).
 - `r04/code/test_tv.py`: independent LP and exact witness checks; requires scipy and numpy.
 - `r04/code/test_tv_browser.py`: Python/Node parity tests (Node.js required).
+- `r04/code/verify_field.py`: independent field LP and exact coarsening-gap verification after local regeneration.
 - `tv.html`: local CSV import, exact BigInt audit and witnesses. Default published Madinah example, not DKASC data. The local import does not transmit the input.
 - Previous independent and shared-regime work: [R03 source and instructions](r03/code/SOURCE.md), [R03 app](r03/index.html). Older versions remain in Git history.
 All original implementation CC0; source material subject to its owners' terms. No unpublished manuscripts or restricted data distributed. No calibrated physical error, future-probability or procurement claim.
