@@ -1,0 +1,1 @@
+7560 exact structured endpoint comparisons; 180 exact alpha intervals; 3780 independent-relaxation endpoint comparisons passed.

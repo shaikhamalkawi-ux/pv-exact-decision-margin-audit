@@ -1,0 +1,10 @@
+{
+  "settings": 1890,
+  "strictly_looser_group_bounds": 266,
+  "recovered_shared_guarantees": 0,
+  "group_status": {
+    "MONO": 528,
+    "POLY": 137,
+    "ABSTAIN": 1225
+  }
+}

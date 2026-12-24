@@ -1,0 +1,2 @@
+Half-last-printed-digit sensitivity: 378 cases, 756 oracle endpoints; Counter({'MONO': 178, 'ABSTAIN': 136, 'POLY': 64})
+Worked scenario [1, '1/5', '3/5', '-399/500000', '8399/500000', 'ABSTAIN'] decimal -0.000798 0.016798

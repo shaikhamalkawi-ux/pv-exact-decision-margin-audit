@@ -1,0 +1,5 @@
+band,dust_irradiance_W_m2,thermal_irradiance_W_m2,mono_dust_loss_pct,poly_dust_loss_pct,mono_thermal_loss_pct,poly_thermal_loss_pct
+Low,467-472,439-499,8.09,10.21,9.0,21.0
+Medium-low,620-682,641-651,6.39,5.9,19.24,27.75
+Medium-high,813-861,829-959,6.36,3.57,20.6,17.47
+High,1010-1039,1013-1022,6.11,1.65,15.5,14.37

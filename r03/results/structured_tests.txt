@@ -1,0 +1,23 @@
+{
+  "settings": 3780,
+  "point_alpha_cases": 1890,
+  "exact_verified_endpoints": 7560,
+  "random_endpoints": 600,
+  "interval_predicate_checks": 3942,
+  "structured_status": {
+    "MONO": 930,
+    "ABSTAIN": 2654,
+    "POLY": 196
+  },
+  "fixed_shared_status": {
+    "MONO": 528,
+    "POLY": 137,
+    "ABSTAIN": 1225
+  },
+  "fixed_independent_status": {
+    "MONO": 520,
+    "POLY": 131,
+    "ABSTAIN": 1239
+  },
+  "recovered": 14
+}

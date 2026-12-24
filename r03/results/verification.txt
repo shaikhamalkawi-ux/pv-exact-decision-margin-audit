@@ -1,0 +1,2 @@
+4611 pair records: both endpoint values and both witnesses verified by full corner enumeration.
+1281 joint certificates independently verified; no undecided classifications in this dataset.
