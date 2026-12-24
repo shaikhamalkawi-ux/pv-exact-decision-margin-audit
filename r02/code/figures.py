@@ -4,6 +4,7 @@ import numpy as np,pandas as pd,matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 base=Path(__file__).resolve().parent.parent
+(base/"manuscript").mkdir(exist_ok=True)
 plt.rcParams.update({"font.size":9,"axes.labelsize":9,"legend.fontsize":7.6,"pdf.fonttype":42,"font.family":"DejaVu Sans"})
 t=pd.read_csv(base/"results/thresholds.csv")
 from fractions import Fraction
