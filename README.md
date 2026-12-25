@@ -1,4 +1,9 @@
-# PV Decision-Margin Audit — R04 / C06
+# PV Decision-Margin Audit — R05 / C07
+[Open the updated total-variation certificate](https://shaikhamalkawi-ux.github.io/pv-exact-decision-margin-audit/tv.html)
+
+R05/C07 adds retrospective 2021 validation, fine and daily resolutions, capped reweighting and day-block resampling, multi-alternative joint co-lead LP and external source audits. See [R05 reproduction guide](r05/code/R05_README.md). All raw data and source-derived private field results and witnesses are excluded. The app accepts locally generated private inputs and never uploads them. The executable joint example distinguishes pairwise and common-weight tie thresholds. Older releases remain in Git history and r04/r03 directories.
+
+## Previous R04 / C06 release
 [Open the application](https://shaikhamalkawi-ux.github.io/pv-exact-decision-margin-audit/) | [Total-variation certificate](https://shaikhamalkawi-ux.github.io/pv-exact-decision-margin-audit/tv.html)
 R04 adds exact probability-simplex total-variation decision margins and first-loss radii, with an explicit distinction between grouped regimes and record-level support. A private research experiment uses independent Australian PV measurements; no raw or derived DKASC field results are bundled in this public release. Download from the operator under its terms and run the pipeline locally.
 ## Reproduction
